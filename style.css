@@ -1,0 +1,46 @@
+h1{
+    color: red;
+}
+hr{
+    color: black;
+}
+h2{
+    font-style: italic;
+    text-decoration:solid;
+    color: chartreuse;
+}
+.first{
+    text-decoration: line-through;
+}
+.second{
+    background-color: yellow;
+}
+.third{
+    text-decoration: underline;
+    font-style: italic;
+}
+.list{
+    color:brown;
+    letter-spacing: 5px;
+}
+.fourth{
+    background-color: yellow;
+}
+.para1{
+    font-size: larger;
+    color: brown;
+}
+.para2{
+    font-size: x-small;
+    color: brown;
+}
+.para3{
+    color: brown;
+    font-style: italic;
+}
+.para4{
+    color: brown;
+}
+.fifth{
+    background-color: yellow;
+}
